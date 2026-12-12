@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cristinaalonsoblanch.github.io/sitemap.xml
