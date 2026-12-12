@@ -227,6 +227,37 @@ dt { color: var(--ink); font-weight: 500; }
 footer .wrap { padding-block: 1rem; font-size: var(--small); border-top: 1px solid #956773; }
 footer .icon { transform: rotate(180deg); }
 
+/* Keep each cover at its published aspect ratio and scale down on phones. */
+.publication { align-items: center; }
+.publication img {
+    width: min(85%, 15rem);
+    height: auto;
+    justify-self: center;
+    box-shadow: 0 1.2rem 2rem -0.75rem #39211f55, 0 3px 6px #39211f29;
+}
+.publication h2 { margin: 1rem 0 1.25rem; }
+.publication h2 span {
+    display: block;
+    margin-top: 0.6rem;
+    color: var(--wine);
+    font-size: clamp(1.35rem, 1.85vw, 1.8rem);
+    letter-spacing: -0.015em;
+    font-style: italic;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+.store { margin-block: 1.4rem 0.65rem; color: var(--ink); font-weight: 500; }
+.formats { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.formats .button { padding: 0.65rem 1.25rem; border: 1px solid var(--wine); }
+.formats .button + .button { background: transparent; color: var(--wine); }
+.formats .button + .button:hover { background: var(--paper); }
+@media (max-width: 54rem) {
+    .publication img { width: min(52%, 11rem); }
+}
+@media (max-width: 24rem) {
+    .formats .button { padding-inline: 0.85rem; }
+}
+
 /* Compact navigation appears only once its button has a working handler. */
 @media (max-width: 64rem) {
     .wrap { width: 89%; }
